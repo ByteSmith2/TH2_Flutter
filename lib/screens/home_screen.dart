@@ -49,7 +49,9 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Smart Note ")),
+      appBar: AppBar(
+        title: const Text("Smart Note - Ngô Văn Hiến - 2351060444"),
+      ),
       body: Column(
         children: [
           // 🔍 SEARCH BAR
